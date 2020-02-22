@@ -2,9 +2,12 @@
 
 The Nocturnal Animals mod adds a DefModExtension called ``NocturnalAnimals.ExtendedRaceProperties`` which contains a single field, ``bodyClock``, that allows you to define the circadian rhythm that an animal has.
 
-There are three possible values for this ``bodyClock`` field with their following effects:<br>
-``Diurnal`` (default) - The pawn sleeps through 10 PM to 6 AM<br>
-``Nocturnal`` - The pawn sleeps through 11 AM to 7 PM<br>
+There are three possible values for this ``bodyClock`` field with their following effects:
+
+``Diurnal`` (default) - The pawn sleeps through 10 PM to 6 AM
+
+``Nocturnal`` - The pawn sleeps through 11 AM to 7 PM
+
 ``Crepuscular`` - The pawn sleeps through 10 PM to 2 AM, and through 11 AM to 3 PM
 
 The following XML can be used as a template for giving animals circadian rhythms, which you would put in your mod's 'Patches' folder and replace all occurrences of ``YourAnimalDef`` with your animal's defName:
