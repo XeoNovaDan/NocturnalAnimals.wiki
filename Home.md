@@ -4,7 +4,7 @@ The Nocturnal Animals mod adds a DefModExtension called ``NocturnalAnimals.Exten
 
 There are three possible values for this ``bodyClock`` field with their following effects:
 
-``Diurnal`` (default) - The pawn sleeps through 10 PM to 6 AM
+``Diurnal`` - The pawn sleeps through 10 PM to 6 AM
 
 ``Nocturnal`` - The pawn sleeps through 11 AM to 7 PM
 
