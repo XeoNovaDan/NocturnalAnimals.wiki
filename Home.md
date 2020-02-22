@@ -10,7 +10,7 @@ There are three possible values for this ``bodyClock`` field with their followin
 
 ``Crepuscular`` - The pawn sleeps through 10 PM to 2 AM, and through 11 AM to 3 PM
 
-The following XML can be used as a template for giving animals circadian rhythms, which you would put in your mod's 'Patches' folder and replace all occurrences of ``YourAnimalDef`` with your animal's defName:
+The following XML can be used as a template for giving animals circadian rhythms, which you would put in your mod's 'Patches' folder and replace ``YourAnimalDef`` with your animal's defName:
 ```xml
 <Patch>
 
